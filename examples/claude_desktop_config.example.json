@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pdf2mcq": {
+      "command": "/FULL/PATH/TO/pdf2mcq/.venv/bin/python",
+      "args": ["-m", "pdf2mcq.mcp_server"]
+    }
+  }
+}

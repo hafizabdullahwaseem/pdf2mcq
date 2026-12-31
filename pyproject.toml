@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf2mcq"
+version = "0.1.0"
+description = "Turn text-based PDFs into multiple-choice questions, offline or with Claude."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Hafiz Abdullah Waseem" }]
+dependencies = ["pypdf>=4.0"]
+
+[project.optional-dependencies]
+ai = ["anthropic>=0.40"]
+pdf = ["reportlab>=4.0"]
+mcp = ["mcp>=1.2", "reportlab>=4.0"]
+dev = ["pytest>=8", "reportlab>=4.0", "mcp>=1.2"]
+
+[project.scripts]
+pdf2mcq = "pdf2mcq.cli:main"
+pdf2mcq-mcp = "pdf2mcq.mcp_server:main"
+
+[tool.setuptools]
+packages = ["pdf2mcq"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,262 @@
+{
+  "title": "sample_chapter: MCQs",
+  "generated": "2026-12-27T10:49:11+00:00",
+  "count": 15,
+  "questions": [
+    {
+      "question": "According to the text, what is a program?",
+      "options": [
+        "A step-by-step procedure for solving a problem",
+        "The ability of a machine to perform tasks that normally need human intelligence",
+        "An ordered collection of items that can be changed after it is created",
+        "A set of instructions that tells a computer what to do"
+      ],
+      "answer": "D",
+      "answer_text": "A set of instructions that tells a computer what to do",
+      "explanation": "From the text: \"A program is a set of instructions that tells a computer what to do.\"",
+      "page": 1,
+      "source": "offline",
+      "origin": null,
+      "evidence": "",
+      "flags": []
+    },
+    {
+      "question": "According to the text, what is Python?",
+      "options": [
+        "A whole number without a fractional part",
+        "A high-level programming language that is easy to read and write",
+        "A step-by-step procedure for solving a problem",
+        "A sequence of characters written inside quotation marks"
+      ],
+      "answer": "B",
+      "answer_text": "A high-level programming language that is easy to read and write",
+      "explanation": "From the text: \"Python is a high-level programming language that is easy to read and write.\"",
+      "page": 1,
+      "source": "offline",
+      "origin": null,
+      "evidence": "",
+      "flags": []
+    },
+    {
+      "question": "According to the text, what is a variable?",
+      "options": [
+        "A whole number without a fractional part",
+        "A set of instructions that tells a computer what to do",
+        "The ability of a machine to perform tasks that normally need human intelligence",
+        "A named location in memory that stores a value"
+      ],
+      "answer": "D",
+      "answer_text": "A named location in memory that stores a value",
+      "explanation": "From the text: \"A variable is a named location in memory that stores a value.\"",
+      "page": 1,
+      "source": "offline",
+      "origin": null,
+      "evidence": "",
+      "flags": []
+    },
+    {
+      "question": "According to the text, what is a function?",
+      "options": [
+        "A sequence of characters written inside quotation marks",
+        "A high-level programming language that is easy to read and write",
+        "The ability of a machine to perform tasks that normally need human intelligence",
+        "A reusable block of code that performs one specific task"
+      ],
+      "answer": "D",
+      "answer_text": "A reusable block of code that performs one specific task",
+      "explanation": "From the text: \"A function is a reusable block of code that performs one specific task.\"",
+      "page": 1,
+      "source": "offline",
+      "origin": null,
+      "evidence": "",
+      "flags": []
+    },
+    {
+      "question": "Fill in the blank: Comments begin with the hash symbol and are ignored by the _____.",
+      "options": [
+        "collection",
+        "intelligence",
+        "interpreter",
+        "characters"
+      ],
+      "answer": "C",
+      "answer_text": "interpreter",
+      "explanation": "From the text: \"Comments begin with the hash symbol and are ignored by the interpreter.\"",
+      "page": 1,
+      "source": "offline",
+      "origin": null,
+      "evidence": "",
+      "flags": []
+    },
+    {
+      "question": "According to the text, what is an algorithm?",
+      "options": [
+        "A step-by-step procedure for solving a problem",
+        "A named location in memory that stores a value",
+        "The ability of a machine to perform tasks that normally need human intelligence",
+        "A reusable block of code that performs one specific task"
+      ],
+      "answer": "A",
+      "answer_text": "A step-by-step procedure for solving a problem",
+      "explanation": "From the text: \"An algorithm is a step-by-step procedure for solving a problem.\"",
+      "page": 1,
+      "source": "offline",
+      "origin": null,
+      "evidence": "",
+      "flags": []
+    },
+    {
+      "question": "Fill in the blank: Flowcharts show an _____ using symbols such as ovals, rectangles and diamonds.",
+      "options": [
+        "algorithm",
+        "integer",
+        "examples",
+        "ability"
+      ],
+      "answer": "A",
+      "answer_text": "algorithm",
+      "explanation": "From the text: \"Flowcharts show an algorithm using symbols such as ovals, rectangles and diamonds.\"",
+      "page": 1,
+      "source": "offline",
+      "origin": null,
+      "evidence": "",
+      "flags": []
+    },
+    {
+      "question": "What does debugging mean?",
+      "options": [
+        "Finding and fixing errors in a program",
+        "A step-by-step procedure for solving a problem",
+        "A set of instructions that tells a computer what to do",
+        "A high-level programming language that is easy to read and write"
+      ],
+      "answer": "A",
+      "answer_text": "Finding and fixing errors in a program",
+      "explanation": "From the text: \"Debugging means finding and fixing errors in a program.\"",
+      "page": 1,
+      "source": "offline",
+      "origin": null,
+      "evidence": "",
+      "flags": []
+    },
+    {
+      "question": "According to the text, what is an integer?",
+      "options": [
+        "An ordered collection of items that can be changed after it is created",
+        "A named location in memory that stores a value",
+        "A reusable block of code that performs one specific task",
+        "A whole number without a fractional part"
+      ],
+      "answer": "D",
+      "answer_text": "A whole number without a fractional part",
+      "explanation": "From the text: \"An integer is a whole number without a fractional part.\"",
+      "page": 2,
+      "source": "offline",
+      "origin": null,
+      "evidence": "",
+      "flags": []
+    },
+    {
+      "question": "According to the text, what is a string?",
+      "options": [
+        "A named location in memory that stores a value",
+        "A set of instructions that tells a computer what to do",
+        "A sequence of characters written inside quotation marks",
+        "A step-by-step procedure for solving a problem"
+      ],
+      "answer": "C",
+      "answer_text": "A sequence of characters written inside quotation marks",
+      "explanation": "From the text: \"A string is a sequence of characters written inside quotation marks.\"",
+      "page": 2,
+      "source": "offline",
+      "origin": null,
+      "evidence": "",
+      "flags": []
+    },
+    {
+      "question": "Fill in the blank: A Boolean _____ can only be True or False.",
+      "options": [
+        "rules",
+        "program",
+        "value",
+        "begin"
+      ],
+      "answer": "C",
+      "answer_text": "value",
+      "explanation": "From the text: \"A Boolean value can only be True or False.\"",
+      "page": 2,
+      "source": "offline",
+      "origin": null,
+      "evidence": "",
+      "flags": []
+    },
+    {
+      "question": "Fill in the blank: The if statement lets a _____ choose between different paths depending on a condition.",
+      "options": [
+        "value",
+        "language",
+        "program",
+        "becomes"
+      ],
+      "answer": "C",
+      "answer_text": "program",
+      "explanation": "From the text: \"The if statement lets a program choose between different paths depending on a condition.\"",
+      "page": 2,
+      "source": "offline",
+      "origin": null,
+      "evidence": "",
+      "flags": []
+    },
+    {
+      "question": "Fill in the blank: A typical classroom program might repeat a calculation _____ times and print 5 results each time.",
+      "options": [
+        "8",
+        "7",
+        "12",
+        "10"
+      ],
+      "answer": "D",
+      "answer_text": "10",
+      "explanation": "From the text: \"A typical classroom program might repeat a calculation 10 times and print 5 results each time.\"",
+      "page": 2,
+      "source": "offline",
+      "origin": null,
+      "evidence": "",
+      "flags": []
+    },
+    {
+      "question": "Fill in the blank: Data science uses _____ and statistics to find useful patterns in large collections of data.",
+      "options": [
+        "starting",
+        "learning",
+        "programming",
+        "debugging"
+      ],
+      "answer": "C",
+      "answer_text": "programming",
+      "explanation": "From the text: \"Data science uses programming and statistics to find useful patterns in large collections of data.\"",
+      "page": 2,
+      "source": "offline",
+      "origin": null,
+      "evidence": "",
+      "flags": []
+    },
+    {
+      "question": "According to the text, what is artificial intelligence?",
+      "options": [
+        "The ability of a machine to perform tasks that normally need human intelligence",
+        "A whole number without a fractional part",
+        "A step-by-step procedure for solving a problem",
+        "An ordered collection of items that can be changed after it is created"
+      ],
+      "answer": "A",
+      "answer_text": "The ability of a machine to perform tasks that normally need human intelligence",
+      "explanation": "From the text: \"Artificial intelligence is the ability of a machine to perform tasks that normally need human intelligence.\"",
+      "page": 2,
+      "source": "offline",
+      "origin": null,
+      "evidence": "",
+      "flags": []
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+// sample_chapter: MCQs
+
+::Q1:: According to the text, what is a program? {
+	~A step-by-step procedure for solving a problem
+	~The ability of a machine to perform tasks that normally need human intelligence
+	~An ordered collection of items that can be changed after it is created
+	=A set of instructions that tells a computer what to do
+	####From the text\: "A program is a set of instructions that tells a computer what to do."
+}
+
+::Q2:: According to the text, what is Python? {
+	~A whole number without a fractional part
+	=A high-level programming language that is easy to read and write
+	~A step-by-step procedure for solving a problem
+	~A sequence of characters written inside quotation marks
+	####From the text\: "Python is a high-level programming language that is easy to read and write."
+}
+
+::Q3:: According to the text, what is a variable? {
+	~A whole number without a fractional part
+	~A set of instructions that tells a computer what to do
+	~The ability of a machine to perform tasks that normally need human intelligence
+	=A named location in memory that stores a value
+	####From the text\: "A variable is a named location in memory that stores a value."
+}
+
+::Q4:: According to the text, what is a function? {
+	~A sequence of characters written inside quotation marks
+	~A high-level programming language that is easy to read and write
+	~The ability of a machine to perform tasks that normally need human intelligence
+	=A reusable block of code that performs one specific task
+	####From the text\: "A function is a reusable block of code that performs one specific task."
+}
+
+::Q5:: Fill in the blank\: Comments begin with the hash symbol and are ignored by the _____. {
+	~collection
+	~intelligence
+	=interpreter
+	~characters
+	####From the text\: "Comments begin with the hash symbol and are ignored by the interpreter."
+}
+
+::Q6:: According to the text, what is an algorithm? {
+	=A step-by-step procedure for solving a problem
+	~A named location in memory that stores a value
+	~The ability of a machine to perform tasks that normally need human intelligence
+	~A reusable block of code that performs one specific task
+	####From the text\: "An algorithm is a step-by-step procedure for solving a problem."
+}
+
+::Q7:: Fill in the blank\: Flowcharts show an _____ using symbols such as ovals, rectangles and diamonds. {
+	=algorithm
+	~integer
+	~examples
+	~ability
+	####From the text\: "Flowcharts show an algorithm using symbols such as ovals, rectangles and diamonds."
+}
+
+::Q8:: What does debugging mean? {
+	=Finding and fixing errors in a program
+	~A step-by-step procedure for solving a problem
+	~A set of instructions that tells a computer what to do
+	~A high-level programming language that is easy to read and write
+	####From the text\: "Debugging means finding and fixing errors in a program."
+}
+
+::Q9:: According to the text, what is an integer? {
+	~An ordered collection of items that can be changed after it is created
+	~A named location in memory that stores a value
+	~A reusable block of code that performs one specific task
+	=A whole number without a fractional part
+	####From the text\: "An integer is a whole number without a fractional part."
+}
+
+::Q10:: According to the text, what is a string? {
+	~A named location in memory that stores a value
+	~A set of instructions that tells a computer what to do
+	=A sequence of characters written inside quotation marks
+	~A step-by-step procedure for solving a problem
+	####From the text\: "A string is a sequence of characters written inside quotation marks."
+}
+
+::Q11:: Fill in the blank\: A Boolean _____ can only be True or False. {
+	~rules
+	~program
+	=value
+	~begin
+	####From the text\: "A Boolean value can only be True or False."
+}
+
+::Q12:: Fill in the blank\: The if statement lets a _____ choose between different paths depending on a condition. {
+	~value
+	~language
+	=program
+	~becomes
+	####From the text\: "The if statement lets a program choose between different paths depending on a condition."
+}
+
+::Q13:: Fill in the blank\: A typical classroom program might repeat a calculation _____ times and print 5 results each time. {
+	~8
+	~7
+	~12
+	=10
+	####From the text\: "A typical classroom program might repeat a calculation 10 times and print 5 results each time."
+}
+
+::Q14:: Fill in the blank\: Data science uses _____ and statistics to find useful patterns in large collections of data. {
+	~starting
+	~learning
+	=programming
+	~debugging
+	####From the text\: "Data science uses programming and statistics to find useful patterns in large collections of data."
+}
+
+::Q15:: According to the text, what is artificial intelligence? {
+	=The ability of a machine to perform tasks that normally need human intelligence
+	~A whole number without a fractional part
+	~A step-by-step procedure for solving a problem
+	~An ordered collection of items that can be changed after it is created
+	####From the text\: "Artificial intelligence is the ability of a machine to perform tasks that normally need human intelligence."
+}
