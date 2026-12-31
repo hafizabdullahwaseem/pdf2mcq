@@ -71,6 +71,16 @@ pdf2mcq chapter.pdf -n 20 -f gift,csv
   Back (answer and explanation) and Tags (page number). These two formats follow their public documentation, but I have
   not imported them into the real apps yet, so try a small file first.
 
+## PakMatric / QuizMaster drafts
+
+```bash
+pdf2mcq chapter.pdf -n 20 -f pakmatric      # writes chapter_pakmatric.json
+```
+
+Questions come out in the PakMatric question shape (`question_en` / `question_ur`, `options_*`, `answer` as 0-3,
+`explanation_*`, `tags`, `needs_review`, `source`). They are marked `needs_review` with a note, get placeholder ids
+(`draft-001`) and are not a full data file: pick the chapter and topic, give real ids, then run the app's validator.
+
 ## Question quality checks
 
 Every run ends with a **lint report** (rule-based, no AI, works offline). It flags questions that break common

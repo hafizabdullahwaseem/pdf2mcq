@@ -156,7 +156,7 @@ def export_mcqs(
 
     questions: list of {"question": str, "options": [4 different strings], "answer": "A"|"B"|"C"|"D",
     "explanation": str (optional), "page": int (optional)}.
-    formats: any of json, md, txt, pdf, gift (Moodle), csv (Anki) (default json and md). pdf needs reportlab and Latin text.
+    formats: any of json, md, txt, pdf, gift (Moodle), csv (Anki), pakmatric (draft questions for the PakMatric app) (default json and md). pdf needs reportlab and Latin text.
     out_dir: folder to write into (default ~/pdf2mcq_output). Files are named <filename>_mcqs.<format>.
     Nothing is written if any question is invalid; the error says which ones to fix.
     """

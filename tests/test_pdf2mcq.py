@@ -3,7 +3,7 @@ import json
 import pytest
 
 from pdf2mcq.cli import main
-from pdf2mcq.export import to_anki_csv, to_gift, to_json, to_markdown, to_text, write_all
+from pdf2mcq.export import to_anki_csv, to_gift, to_pakmatric, to_json, to_markdown, to_text, write_all
 from pdf2mcq.extract import PdfError, extract_pages, parse_page_spec
 from pdf2mcq.generate_ai import AiError, generate_ai, parse_ai_json
 from pdf2mcq.generate_offline import generate_offline
@@ -461,3 +461,25 @@ def test_evaluate_rejects_bad_ratings_and_missing_files(tmp_path, capsys):
     assert eval_main(["score", str(sheet)]) == 1
     assert "ok' or 'bad" in capsys.readouterr().err
     assert eval_main(["sheet", str(tmp_path / "nope.json")]) == 1
+
+
+# ---------- PakMatric draft format ----------
+def test_pakmatric_export_uses_the_app_question_shape():
+    en = MCQ("What is RAM?", ["Memory", "Disk", "Screen", "Mouse"], 0, "", page=2)
+    en.evidence = "RAM is the main memory."
+    ur = MCQ("پاکستان کا دارالحکومت کیا ہے؟", ["اسلام آباد", "لاہور", "کراچی", "پشاور"], 0, "وضاحت")
+    ur.flags = ["short_question"]
+    data = json.loads(to_pakmatric([en, ur], "Ch1"))
+    a, b = data["questions"]
+    assert a["id"] == "draft-001" and a["question_en"] == "What is RAM?" and a["options_en"][0] == "Memory"
+    assert a["answer"] == 0 and a["needs_review"] is True and a["explanation_en"] == "Evidence: RAM is the main memory."
+    assert "question_ur" not in a and a["source"] == "pdf2mcq: page 2"
+    assert b["question_ur"].startswith("پاکستان") and b["options_ur"][0] == "اسلام آباد"
+    assert "short_question" in b["review_note_ur"] and "question_en" not in b
+
+
+def test_pakmatric_file_name_and_cli(tmp_path):
+    out = tmp_path / "o"
+    assert main(["examples/sample_chapter.pdf", "-n", "4", "--mode", "offline", "-f", "pakmatric", "-o", str(out)]) == 0
+    f = out / "sample_chapter_pakmatric.json"
+    assert len(json.loads(f.read_text(encoding="utf-8"))["questions"]) == 4

@@ -12,7 +12,7 @@ from xml.sax.saxutils import escape
 
 from .models import LETTERS, MCQ
 
-FORMATS = ("json", "md", "txt", "pdf", "gift", "csv")
+FORMATS = ("json", "md", "txt", "pdf", "gift", "csv", "pakmatric")
 
 
 def to_json(mcqs: list[MCQ], title: str) -> str:
@@ -85,6 +85,41 @@ def to_anki_csv(mcqs: list[MCQ]) -> str:
     return buf.getvalue()
 
 
+def _is_urdu(text: str) -> bool:
+    return bool(re.search(r"[\u0600-\u06FF]", text))
+
+
+def to_pakmatric(mcqs: list[MCQ], title: str) -> str:
+    """Draft questions in the PakMatric / QuizMaster question shape, ready to merge into a chapter topic.
+
+    Output: {"title", "note", "questions": [...]}. Each question has id, question_en or question_ur (by script),
+    options, answer (index 0-3), explanation, tags, needs_review=true and a review note, and source.
+    Ids are placeholders ("draft-001"): give them real ids when merging. Not a full data file: chapters and
+    topics are chosen by the person merging.
+    """
+    questions = []
+    for i, m in enumerate(mcqs, 1):
+        lang = "ur" if _is_urdu(m.question) else "en"
+        where = ", ".join(x for x in (m.origin, f"page {m.page}" if m.page else "") if x)
+        note = "Draft from pdf2mcq: check the answer and wording against the textbook."
+        if m.flags:
+            note += " Lint: " + ", ".join(m.flags) + "."
+        questions.append({
+            "id": f"draft-{i:03d}",
+            f"question_{lang}": m.question,
+            f"options_{lang}": list(m.options),
+            "answer": m.answer,
+            f"explanation_{lang}": m.explanation or (f"Evidence: {m.evidence}" if m.evidence else ""),
+            "tags": [],
+            "needs_review": True,
+            f"review_note_{lang}": note,
+            "source": "pdf2mcq" + (f": {where}" if where else ""),
+        })
+    payload = {"title": title, "note": "pdf2mcq drafts. Assign real ids, chapter and topic, then validate_data.py.",
+               "questions": questions}
+    return json.dumps(payload, ensure_ascii=False, indent=1) + "\n"
+
+
 def to_pdf(mcqs: list[MCQ], title: str, path: Path) -> None:
     try:
         from reportlab.lib import colors
@@ -129,6 +164,9 @@ def write_all(mcqs: list[MCQ], title: str, out_dir: Path, stem: str, formats: li
             path.write_text(to_text(mcqs, title), encoding="utf-8")
         elif fmt == "gift":
             path.write_text(to_gift(mcqs, title), encoding="utf-8")
+        elif fmt == "pakmatric":
+            path = out_dir / f"{stem}_pakmatric.json"
+            path.write_text(to_pakmatric(mcqs, title), encoding="utf-8")
         elif fmt == "csv":
             path.write_text(to_anki_csv(mcqs), encoding="utf-8")
         elif fmt == "pdf":
